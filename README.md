@@ -41,8 +41,6 @@ The original training dataset contains over 125 million records.
 ```
 retail_demand_forecasting/
 │
-├── data
-│
 ├── images
 │
 ├── notebooks
