@@ -1,0 +1,10 @@
+data/
+*.csv
+data/*
+!data/README.md
+submission.csv
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
