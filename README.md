@@ -1,6 +1,6 @@
 # Retail Demand Forecasting
 
-An end to end demand forecasting pipeline for the Corporación Favorita grocery dataset: exploratory analysis, time-series feature engineering, XGBoost and LightGBM models in comparison to simple baselines, and a 16-day recursive sales forecast (16 to 31 August 2017) for each store-product combination.
+An end to end demand forecasting pipeline for the Corporación Favorita grocery dataset: exploratory analysis, time-series feature engineering, XGBoost and LightGBM models in comparison to simple baselines, and a 16-day sales forecast (16 to 31 August 2017) for each store-product combination.
 
 ## Overview
 
